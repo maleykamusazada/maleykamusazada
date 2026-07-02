@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**maleykamusazada/maleykamusazada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1 align="center">Hi 👋 I'm Maleyka Musazada</h1>
+<h3 align="center">Writer · HR & ESG Professional · AI Annotator</h3><p align="center">
+  🌿 A trilingual storyteller bridging science and words
+</p><p align="center">
+  <a href="mailto:maleykamusazada@gmail.com">
+    <img src="https://img.shields.io/badge/Email-maleykamusazada%40gmail.com-informational?style=flat&logo=gmail&color=EA4335" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Baku%2C%20Azerbaijan-blue" />
+  <img src="https://img.shields.io/badge/Languages-AZ%20%C2%B7%20TR%20%C2%B7%20EN-success" />
+</p>
